@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="128" viewBox="0 0 272 128" role="img" aria-label="AudioSwitcher">
+  <rect x="0.5" y="0.5" width="271" height="127" rx="12" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+
+  <!-- Repo name + subtle arrow -->
+  <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#09090b">AudioSwitcher</text>
+  <text x="252" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8a96">↗</text>
+
+  <!-- Description -->
+  <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52525b">Fast native Windows system tray</text><text x="20" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52525b">audio output switcher &amp; wireless…</text>
+
+  <!-- Footer -->
+  <line x1="20" y1="96" x2="252" y2="96" stroke="#ebebef" stroke-width="1"/>
+  <circle cx="24" cy="111" r="3" fill="#52525b"/>
+  <text x="33" y="114.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#52525b">Rust</text>
+  <text x="252" y="114.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8a96">v0.2.0 · ★ 0</text>
+</svg>
